@@ -603,6 +603,8 @@ async def get_forecast(request: Request) -> ForecastResponse:
     def _run_forecast():
         from src.analytics.forecaster import SentimentForecaster
 
+import utils.transport
+import utils.session
         forecaster = SentimentForecaster()
         return forecaster.run()
 
